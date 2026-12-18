@@ -16,4 +16,4 @@ if (!existsSync(picture)) {
 
 mkdirSync(out, { recursive: true });
 copyFileSync(picture, join(out, "entry.png"));
-console.log("Sofa Fluff Denial: entry.png written to output.");
+console.log("Sofa Fluff Denial: innocent golden retriever, entry.png written to output.");
